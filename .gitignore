@@ -1,0 +1,50 @@
+# ---- Python / OpenSim bridge ----
+osimenv/
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*.log
+mesh_cache/
+
+# ---- Unity (project lives in Sim2Uni/) ----
+Sim2Uni/[Ll]ibrary/
+Sim2Uni/[Tt]emp/
+Sim2Uni/[Oo]bj/
+Sim2Uni/[Bb]uild/
+Sim2Uni/[Bb]uilds/
+Sim2Uni/[Ll]ogs/
+Sim2Uni/[Uu]ser[Ss]ettings/
+Sim2Uni/[Mm]emoryCaptures/
+Sim2Uni/[Rr]ecordings/
+Sim2Uni/Assets/Plugins/Editor/JetBrains*
+
+# Generated IDE / solution files
+*.csproj
+*.unityproj
+*.sln
+*.slnx
+*.suo
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+.vs/
+.idea/
+.vsconfig
+
+# Unity build artifacts
+*.apk
+*.aab
+*.unitypackage
+crashlytics-build.properties
+sysinfo.txt
+
+# OS
+.DS_Store
+Thumbs.db
